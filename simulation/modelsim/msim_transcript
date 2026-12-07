@@ -1,0 +1,67 @@
+# Reading pref.tcl
+# do Cordic_Engine_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+F:/new_proj/Cordic_Engine {F:/new_proj/Cordic_Engine/cordic_engine.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 10:32:49 on Dec 07,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+F:/new_proj/Cordic_Engine" F:/new_proj/Cordic_Engine/cordic_engine.v 
+# -- Compiling module cordic_engine
+# 
+# Top level modules:
+# 	cordic_engine
+# End time: 10:32:49 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+F:/new_proj/Cordic_Engine {F:/new_proj/Cordic_Engine/cordic_atan_lut.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 10:32:49 on Dec 07,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+F:/new_proj/Cordic_Engine" F:/new_proj/Cordic_Engine/cordic_atan_lut.v 
+# -- Compiling module cordic_atan_lut
+# 
+# Top level modules:
+# 	cordic_atan_lut
+# End time: 10:32:49 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+F:/new_proj/Cordic_Engine {F:/new_proj/Cordic_Engine/tb_cordic_sincos.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 10:32:49 on Dec 07,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+F:/new_proj/Cordic_Engine" F:/new_proj/Cordic_Engine/tb_cordic_sincos.v 
+# -- Compiling module tb_cordic_sincos
+# 
+# Top level modules:
+# 	tb_cordic_sincos
+# End time: 10:32:49 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  tb_cordic_sincos
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" tb_cordic_sincos 
+# Start time: 10:32:49 on Dec 07,2026
+# Loading work.tb_cordic_sincos
+# ** Error: (vsim-3033) Instantiation of 'cordic_sincos' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cordic_sincos File: F:/new_proj/Cordic_Engine/tb_cordic_sincos.v Line: 34
+#         Searched libraries:
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/altera
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/220model
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/sgate
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/altera_mf
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/altera_lnsim
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/cyclonev
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/cyclonev_hssi
+#             C:/intelFPGA_lite/20.1/modelsim_ase/altera/verilog/cyclonev_pcie_hip
+#             F:/new_proj/Cordic_Engine/simulation/modelsim/rtl_work
+#             F:/new_proj/Cordic_Engine/simulation/modelsim/rtl_work
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./Cordic_Engine_run_msim_rtl_verilog.do PAUSED at line 13
+# End time: 10:33:52 on Dec 07,2026, Elapsed time: 0:01:03
+# Errors: 1, Warnings: 0

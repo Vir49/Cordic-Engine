@@ -1,0 +1,83 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dF:/new_proj/Cordic_Engine/simulation/modelsim
+vcordic_atan_lut
+Z1 !s110 1796619769
+!i10b 1
+!s100 JjoKQP_6dJ0k>m5IDcUQ_2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IP8GDW16RzLncg?j@JY2z60
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1796616250
+8F:/new_proj/Cordic_Engine/cordic_atan_lut.v
+FF:/new_proj/Cordic_Engine/cordic_atan_lut.v
+!i122 1
+L0 1 38
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1796619769.000000
+!s107 F:/new_proj/Cordic_Engine/cordic_atan_lut.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/new_proj/Cordic_Engine|F:/new_proj/Cordic_Engine/cordic_atan_lut.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+F:/new_proj/Cordic_Engine
+Z8 tCvgOpt 0
+vcordic_engine
+R1
+!i10b 1
+!s100 k9cFK:>Y9YS@<AahF>Rb<0
+R2
+IIkCXI0^bdI[ND;H6z;nzH1
+R3
+R0
+w1796616526
+8F:/new_proj/Cordic_Engine/cordic_engine.v
+FF:/new_proj/Cordic_Engine/cordic_engine.v
+!i122 0
+L0 23 160
+R4
+r1
+!s85 0
+31
+R5
+!s107 F:/new_proj/Cordic_Engine/cordic_engine.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/new_proj/Cordic_Engine|F:/new_proj/Cordic_Engine/cordic_engine.v|
+!i113 1
+R6
+R7
+R8
+vtb_cordic_sincos
+R1
+!i10b 1
+!s100 HI_?76L=^>4aOL>hIB=Te3
+R2
+IGTaTf1fZT3m4g3HaXV?Ri1
+R3
+R0
+w1796619739
+8F:/new_proj/Cordic_Engine/tb_cordic_sincos.v
+FF:/new_proj/Cordic_Engine/tb_cordic_sincos.v
+!i122 2
+L0 4 146
+R4
+r1
+!s85 0
+31
+R5
+!s107 F:/new_proj/Cordic_Engine/tb_cordic_sincos.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/new_proj/Cordic_Engine|F:/new_proj/Cordic_Engine/tb_cordic_sincos.v|
+!i113 1
+R6
+R7
+R8

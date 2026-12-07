@@ -1,0 +1,53 @@
+
+# Quartus generated directories
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+
+# Quartus temporary files
+*.qws
+*.qws.bak
+*.bak
+*.tmp
+*.rpt
+*.summary
+*.jdi
+*.pin
+
+# Simulation generated files
+transcript
+vsim.wlf
+work/
+*.vcd
+*.vpd
+
+# OS generated files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE generated files
+.vscode/
+.idea/
+
+# Build and temporary files
+build/
+dist/
+temp/
+*.log
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+#pdf
+CORDIC_Engine_Design_Verilog_Guide.pdf
+
