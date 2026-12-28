@@ -1,0 +1,1 @@
+{"DESIGN_NAME":"cordic_core","VERILOG_FILES":["dir::rtl/lut/*.v","dir::rtl/core/*.v"],"CLOCK_PORT":"clk","CLOCK_PERIOD":20}

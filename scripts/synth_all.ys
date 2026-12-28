@@ -1,0 +1,33 @@
+# Run from the project root: yosys -l build/synth_all.log scripts/synth_all.ys
+# Identical generic synthesis flow for every top (flattened, followed by checks).
+read_verilog rtl/lut/cordic_atan_lut.v rtl/lut/cordic_atanh_lut.v rtl/lut/cordic_step_lut.v rtl/lut/cordic_scale_constants.v rtl/core/cordic_input_stage.v rtl/core/cordic_controller.v rtl/core/cordic_barrel_shifter.v rtl/core/cordic_micro_rotation.v rtl/core/cordic_output_stage.v rtl/core/cordic_core.v rtl/wrappers/cordic_engine.v rtl/wrappers/cordic_sincos.v rtl/wrappers/cordic_vector.v rtl/wrappers/cordic_sqrt.v
+
+hierarchy -check -top cordic_core
+synth -top cordic_core -flatten
+check -assert
+stat
+write_verilog -noattr build/cordic_core_netlist.v
+
+design -reset
+read_verilog rtl/lut/cordic_atan_lut.v rtl/lut/cordic_atanh_lut.v rtl/lut/cordic_step_lut.v rtl/lut/cordic_scale_constants.v rtl/core/cordic_input_stage.v rtl/core/cordic_controller.v rtl/core/cordic_barrel_shifter.v rtl/core/cordic_micro_rotation.v rtl/core/cordic_output_stage.v rtl/core/cordic_core.v rtl/wrappers/cordic_engine.v rtl/wrappers/cordic_sincos.v rtl/wrappers/cordic_vector.v rtl/wrappers/cordic_sqrt.v
+hierarchy -check -top cordic_sincos
+synth -top cordic_sincos -flatten
+check -assert
+stat
+write_verilog -noattr build/cordic_sincos_netlist.v
+
+design -reset
+read_verilog rtl/lut/cordic_atan_lut.v rtl/lut/cordic_atanh_lut.v rtl/lut/cordic_step_lut.v rtl/lut/cordic_scale_constants.v rtl/core/cordic_input_stage.v rtl/core/cordic_controller.v rtl/core/cordic_barrel_shifter.v rtl/core/cordic_micro_rotation.v rtl/core/cordic_output_stage.v rtl/core/cordic_core.v rtl/wrappers/cordic_engine.v rtl/wrappers/cordic_sincos.v rtl/wrappers/cordic_vector.v rtl/wrappers/cordic_sqrt.v
+hierarchy -check -top cordic_vector
+synth -top cordic_vector -flatten
+check -assert
+stat
+write_verilog -noattr build/cordic_vector_netlist.v
+
+design -reset
+read_verilog rtl/lut/cordic_atan_lut.v rtl/lut/cordic_atanh_lut.v rtl/lut/cordic_step_lut.v rtl/lut/cordic_scale_constants.v rtl/core/cordic_input_stage.v rtl/core/cordic_controller.v rtl/core/cordic_barrel_shifter.v rtl/core/cordic_micro_rotation.v rtl/core/cordic_output_stage.v rtl/core/cordic_core.v rtl/wrappers/cordic_engine.v rtl/wrappers/cordic_sincos.v rtl/wrappers/cordic_vector.v rtl/wrappers/cordic_sqrt.v
+hierarchy -check -top cordic_sqrt
+synth -top cordic_sqrt -flatten
+check -assert
+stat
+write_verilog -noattr build/cordic_sqrt_netlist.v
